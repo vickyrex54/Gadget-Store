@@ -1,0 +1,23 @@
+.product-card {
+  background: #f5f5f7;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  position: relative;
+}
+
+.product-card img {
+  width: 180px;
+  margin-bottom: 15px;
+}
+
+.badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #0071e3;
+  color: white;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 12px;
+}

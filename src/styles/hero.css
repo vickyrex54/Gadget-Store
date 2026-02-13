@@ -1,0 +1,33 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 40px;
+}
+
+.hero-card {
+  background: #f5f5f7;
+  padding: 50px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-card img {
+  width: 250px;
+}
+
+.hero-card.blue {
+  background: #e6f2ff;
+}
+
+.hero-card button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #0071e3;
+  color: white;
+  cursor: pointer;
+}
